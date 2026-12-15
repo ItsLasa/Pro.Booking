@@ -173,22 +173,3 @@ All routes are under `/api/v1`. Responses use a shared envelope: `{ success, dat
 ```bash
 npm run test
 ```
-
-Unit tests cover money, dates, references, and email helpers. Integration tests cover admin authentication with Supertest.
-
-## Deployment
-
-See the detailed guides for each target:
-
-- `DEPLOYMENT.md` – frontend, API, MySQL, and reverse proxy notes.
-- `CPANEL_DEPLOYMENT_GUIDE.md` – cPanel with Passenger and `app.js`.
-- `PAYHERE_SETUP.md` – PayHere sandbox and live configuration.
-- `ADMIN_GUIDE.md` – admin login and operational workflows.
-- `BOOKING_ENGINE.md` – architecture, commands, and endpoint details.
-
-## Security Notes
-
-- No real secrets are included in this repository.
-- Use HTTPS in production so admin session cookies are sent as secure.
-- Use least-privilege MySQL credentials.
-- Back up the database daily and keep booking, payment, and audit tables for the required retention period.
