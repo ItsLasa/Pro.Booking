@@ -1,6 +1,6 @@
-# Royal Mansion Resort Villa
+# Booking Engine
 
-A direct booking website and property management system (PMS) for a private luxury villa in Pussallawa, Nuwara Eliya, Sri Lanka. Guests can browse packages, check availability, book a stay, pay online, and manage their booking. Resort staff get a full Owner Console to run bookings, rooms, rates, payments, housekeeping, maintenance, guests, staff, and reports.
+A direct booking website and property management system (PMS) for a private luxury villa,hotels. Guests can browse packages, check availability, book a stay, pay online, and manage their booking. Resort staff get a full Owner Console to run bookings, rooms, rates, payments, housekeeping, maintenance, guests, staff, and reports.
 
 ## Features
 
