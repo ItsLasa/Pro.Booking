@@ -90,7 +90,7 @@ The seed creates a development owner account and sample packages, rates, add-ons
 
 ```env
 ADMIN_SEED_EMAIL=owner@example.test
-ADMIN_SEED_PASSWORD=ChangeMe123!
+ADMIN_SEED_PASSWORD=test66666!
 ```
 
 Admin console URL: `http://localhost:3000/admin`
@@ -157,19 +157,3 @@ All routes are under `/api/v1`. Responses use a shared envelope: `{ success, dat
 - Bookings, calendar, rooms, rates, packages, add-ons, payments
 - Guests, housekeeping, maintenance, reports, staff, settings, audit logs
 
-### Cron
-
-- `POST /cron/expire-holds` with header `x-cron-secret`
-
-## Booking Safety
-
-- Availability uses the standard overlap rule: `existingCheckIn < requestedCheckOut` and `existingCheckOut > requestedCheckIn`.
-- Holds recalculate price and availability inside a serializable Prisma transaction.
-- Cancelled and expired bookings do not occupy inventory.
-- Rate limits protect holds, login attempts, and booking status lookups.
-
-## Testing
-
-```bash
-npm run test
-```
