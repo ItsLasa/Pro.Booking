@@ -12,7 +12,7 @@ A direct booking website and property management system (PMS) for a private luxu
 - Reservation holds with automatic expiry to keep inventory safe.
 - Online payment with PayHere (Sri Lanka) and optional bank transfer.
 - Booking lookup and cancellation requests from the manage-booking page.
-- iCal calendar feed for external calendar sync (booking references and blocked dates only).
+
 
 ### Owner Console (`/admin`)
 
